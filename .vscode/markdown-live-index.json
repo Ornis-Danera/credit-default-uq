@@ -1,0 +1,311 @@
+{
+  "version": 5,
+  "links": [],
+  "fileMap": [
+    [
+      "logistic_wm",
+      "worked_math/logistic_wm.md"
+    ],
+    [
+      "02_poisson",
+      "math/02_poisson.md"
+    ],
+    [
+      "02_logistic",
+      "math/02_logistic.md"
+    ],
+    [
+      "02_logistic other maths",
+      "math/02_logistic other maths.md"
+    ],
+    [
+      "01_bernoulli_mle",
+      "math/01_bernoulli_mle.md"
+    ],
+    [
+      "license",
+      ".venv/Lib/site-packages/numpy/random/LICENSE.md"
+    ],
+    [
+      "authors",
+      ".venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md"
+    ],
+    [
+      "best_practices",
+      ".venv/Lib/site-packages/pyparsing/ai/best_practices.md"
+    ],
+    [
+      "readme",
+      ".venv/Lib/site-packages/debugpy/_vendored/pydevd/pydevd_plugins/extensions/README.md"
+    ]
+  ],
+  "fileDisplayMap": [
+    [
+      "worked_math/logistic_wm.md",
+      "logistic_wm"
+    ],
+    [
+      "math/02_poisson.md",
+      "02_poisson"
+    ],
+    [
+      "math/02_logistic.md",
+      "02_logistic"
+    ],
+    [
+      "math/02_logistic other maths.md",
+      "02_logistic other maths"
+    ],
+    [
+      "math/01_bernoulli_mle.md",
+      "01_bernoulli_mle"
+    ],
+    [
+      ".venv/Lib/site-packages/pyzmq-27.3.0.dist-info/licenses/LICENSE.md",
+      "LICENSE"
+    ],
+    [
+      ".venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
+      "AUTHORS"
+    ],
+    [
+      ".venv/Lib/site-packages/pyparsing/ai/best_practices.md",
+      "best_practices"
+    ],
+    [
+      ".venv/Lib/site-packages/zmq/backend/cffi/README.md",
+      "README"
+    ],
+    [
+      ".venv/Lib/site-packages/debugpy/_vendored/pydevd/pydevd_plugins/extensions/README.md",
+      "README"
+    ],
+    [
+      ".venv/Lib/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+      "LICENSE"
+    ],
+    [
+      ".venv/Lib/site-packages/pip/_vendor/idna/LICENSE.md",
+      "LICENSE"
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "LICENSE"
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "LICENSE"
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md",
+      "NCSA Open Source License"
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+      "SPLITMIX64"
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "SFC64"
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      "PHILOX"
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "MT19937"
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "PCG64"
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "LICENSE"
+    ],
+    [
+      ".venv/Lib/site-packages/numpy/random/LICENSE.md",
+      "NCSA Open Source License"
+    ]
+  ],
+  "fileMetadataMap": [
+    [
+      "worked_math/logistic_wm.md",
+      {
+        "path": "/worked_math",
+        "tags": []
+      }
+    ],
+    [
+      "math/02_poisson.md",
+      {
+        "path": "/math",
+        "tags": [],
+        "preview": "Poisson ($Ki\\in\\{0,1,2,\\dots\\}$) pmf: $P(K=k)=\\frac{\\lambda^{k}e^{-\\lambda}}{k!}$ loglik: $\\ell(\\lam..."
+      }
+    ],
+    [
+      "math/02_logistic.md",
+      {
+        "path": "/math",
+        "tags": [],
+        "preview": "$$ \\sigma(z) = \\frac{1}{1 + e^{-z}}, \\qquad \\sigma'(z) = \\sigma(z)\\big(1 - \\sigma(z)\\big) $$ $$ zi =..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/pyzmq-27.3.0.dist-info/licenses/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/pyzmq-27.3.0.dist-info/licenses",
+        "tags": [],
+        "preview": "BSD 3-Clause License Copyright (c) 2009-2012, Brian Granger, Min Ragan-Kelley All rights reserved. R..."
+      }
+    ],
+    [
+      "math/02_logistic other maths.md",
+      {
+        "path": "/math",
+        "tags": [],
+        "preview": "For one customer $i$, the log-likelihood is: $$ \\elli = yi \\ln(pi) + (1 - yi)\\ln(1 - pi) $$ Because ..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/zmq/backend/cffi/README.md",
+      {
+        "path": "/.venv/Lib/site-packages/zmq/backend/cffi",
+        "tags": [],
+        "preview": "PyZMQ's CFFI support is designed only for (Unix) systems conforming to havesysunh = True."
+      }
+    ],
+    [
+      "math/01_bernoulli_mle.md",
+      {
+        "path": "/math",
+        "tags": [],
+        "preview": "Bernoulli ($yi\\in\\{0,1\\}$, $k=\\sumi yi$, $N$ customers) pmf: $P(Y=y)=p^{y}(1-p)^{1-y}$ loglik: $\\ell..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/debugpy/_vendored/pydevd/pydevd_plugins/extensions/README.md",
+      {
+        "path": "/.venv/Lib/site-packages/debugpy/_vendored/pydevd/pydevd_plugins/extensions",
+        "tags": [],
+        "preview": "Extensions allow extending the debugger without modifying the debugger code. This is implemented wit..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
+      {
+        "path": "/.venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses",
+        "tags": [],
+        "preview": "This is a (possibly incomplete) list of all the contributors to python-dateutil, initially generated..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort",
+        "tags": [],
+        "preview": "BSD 3-Clause License Copyright (c) 2022, Intel. All rights reserved. Redistribution and use in sourc..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/idna",
+        "tags": [],
+        "preview": "BSD 3-Clause License Copyright (c) 2013-2026, Kim Davies and contributors. All rights reserved. Redi..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random",
+        "tags": [],
+        "preview": "This software is dual-licensed under the The University of Illinois/NCSA Open Source License (NCSA) ..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/pyparsing/ai/best_practices.md",
+      {
+        "path": "/.venv/Lib/site-packages/pyparsing/ai",
+        "tags": [],
+        "preview": "<!-- This file contains instructions for best practices for developing parsers with pyparsing, and c..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64",
+        "tags": [],
+        "preview": "Written in 2015 by Sebastiano Vigna (vigna@acm.org) To the extent possible under law, the author has..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/pip/_vendor/idna/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/pip/_vendor/idna",
+        "tags": [],
+        "preview": "BSD 3-Clause License Copyright (c) 2013-2026, Kim Davies and contributors. All rights reserved. Redi..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64",
+        "tags": [],
+        "preview": "Adapted from a C++ implementation of Chris Doty-Humphrey's SFC PRNG. https://gist.github.com/imneme/..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox",
+        "tags": [],
+        "preview": "Copyright 2010-2012, D. E. Shaw Research. All rights reserved. Redistribution and use in source and ..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937",
+        "tags": [],
+        "preview": "Copyright (c) 2003-2005, Jean-Sebastien Roy (js@jeannot.org) The rkrandom and rkseed functions algor..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64",
+        "tags": [],
+        "preview": "PCG Random Number Generation for C. Copyright 2014 Melissa O'Neill <oneill@pcg-random.org Permission..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft",
+        "tags": [],
+        "preview": "Copyright (C) 2010-2018 Max-Planck-Society All rights reserved. Redistribution and use in source and..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions",
+        "tags": [],
+        "preview": "Copyright (c) 2005-2017, NumPy Developers. All rights reserved. Redistribution and use in source and..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/numpy/random/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/numpy/random",
+        "tags": [],
+        "preview": "This software is dual-licensed under the The University of Illinois/NCSA Open Source License (NCSA) ..."
+      }
+    ]
+  ],
+  "tagMap": [],
+  "propertyMap": []
+}
