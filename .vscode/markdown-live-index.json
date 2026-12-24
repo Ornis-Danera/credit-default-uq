@@ -36,7 +36,7 @@
     ],
     [
       "license",
-      ".venv/Lib/site-packages/numpy/random/LICENSE.md"
+      ".venv/Lib/site-packages/pip/_vendor/idna/LICENSE.md"
     ],
     [
       "authors",
@@ -77,32 +77,8 @@
       "01_bernoulli_mle"
     ],
     [
-      ".venv/Lib/site-packages/zmq/backend/cffi/README.md",
-      "README"
-    ],
-    [
-      ".venv/Lib/site-packages/debugpy/_vendored/pydevd/pydevd_plugins/extensions/README.md",
-      "README"
-    ],
-    [
-      ".venv/Lib/site-packages/pyzmq-27.3.0.dist-info/licenses/LICENSE.md",
-      "LICENSE"
-    ],
-    [
-      ".venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
-      "AUTHORS"
-    ],
-    [
-      ".venv/Lib/site-packages/pyparsing/ai/best_practices.md",
-      "best_practices"
-    ],
-    [
-      ".venv/Lib/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
-      "LICENSE"
-    ],
-    [
-      ".venv/Lib/site-packages/pip/_vendor/idna/LICENSE.md",
-      "LICENSE"
+      "README.md",
+      "Credit-default uncertainty (work in progress)"
     ],
     [
       ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
@@ -137,12 +113,40 @@
       "NCSA Open Source License"
     ],
     [
+      ".venv/Lib/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+      "LICENSE"
+    ],
+    [
       ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
       "LICENSE"
     ],
     [
+      ".venv/Lib/site-packages/zmq/backend/cffi/README.md",
+      "README"
+    ],
+    [
+      ".venv/Lib/site-packages/pyzmq-27.3.0.dist-info/licenses/LICENSE.md",
+      "LICENSE"
+    ],
+    [
+      ".venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
+      "AUTHORS"
+    ],
+    [
+      ".venv/Lib/site-packages/pyparsing/ai/best_practices.md",
+      "best_practices"
+    ],
+    [
       ".venv/Lib/site-packages/numpy/random/LICENSE.md",
       "NCSA Open Source License"
+    ],
+    [
+      ".venv/Lib/site-packages/pip/_vendor/idna/LICENSE.md",
+      "LICENSE"
+    ],
+    [
+      ".venv/Lib/site-packages/debugpy/_vendored/pydevd/pydevd_plugins/extensions/README.md",
+      "README"
     ]
   ],
   "fileMetadataMap": [
@@ -154,18 +158,18 @@
       }
     ],
     [
+      "worked_math/logistic_wm.md",
+      {
+        "path": "/worked_math",
+        "tags": []
+      }
+    ],
+    [
       "math/neural_net.md",
       {
         "path": "/math",
         "tags": [],
         "preview": "Shapes: $N$ customers, $d$ features, $h$ hidden units. $\\lambda{\\text{L2}}$ is the L2 penalty (l2), ..."
-      }
-    ],
-    [
-      "worked_math/logistic_wm.md",
-      {
-        "path": "/worked_math",
-        "tags": []
       }
     ],
     [
@@ -185,75 +189,11 @@
       }
     ],
     [
-      "math/02_logistic other maths.md",
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
       {
-        "path": "/math",
+        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64",
         "tags": [],
-        "preview": "For one customer $i$, the log-likelihood is: $$ \\elli = yi \\ln(pi) + (1 - yi)\\ln(1 - pi) $$ Because ..."
-      }
-    ],
-    [
-      ".venv/Lib/site-packages/zmq/backend/cffi/README.md",
-      {
-        "path": "/.venv/Lib/site-packages/zmq/backend/cffi",
-        "tags": [],
-        "preview": "PyZMQ's CFFI support is designed only for (Unix) systems conforming to havesysunh = True."
-      }
-    ],
-    [
-      "math/01_bernoulli_mle.md",
-      {
-        "path": "/math",
-        "tags": [],
-        "preview": "Bernoulli ($yi\\in\\{0,1\\}$, $k=\\sumi yi$, $N$ customers) pmf: $P(Y=y)=p^{y}(1-p)^{1-y}$ loglik: $\\ell..."
-      }
-    ],
-    [
-      ".venv/Lib/site-packages/debugpy/_vendored/pydevd/pydevd_plugins/extensions/README.md",
-      {
-        "path": "/.venv/Lib/site-packages/debugpy/_vendored/pydevd/pydevd_plugins/extensions",
-        "tags": [],
-        "preview": "Extensions allow extending the debugger without modifying the debugger code. This is implemented wit..."
-      }
-    ],
-    [
-      ".venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
-      {
-        "path": "/.venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses",
-        "tags": [],
-        "preview": "This is a (possibly incomplete) list of all the contributors to python-dateutil, initially generated..."
-      }
-    ],
-    [
-      ".venv/Lib/site-packages/pyzmq-27.3.0.dist-info/licenses/LICENSE.md",
-      {
-        "path": "/.venv/Lib/site-packages/pyzmq-27.3.0.dist-info/licenses",
-        "tags": [],
-        "preview": "BSD 3-Clause License Copyright (c) 2009-2012, Brian Granger, Min Ragan-Kelley All rights reserved. R..."
-      }
-    ],
-    [
-      ".venv/Lib/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
-      {
-        "path": "/.venv/Lib/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/idna",
-        "tags": [],
-        "preview": "BSD 3-Clause License Copyright (c) 2013-2026, Kim Davies and contributors. All rights reserved. Redi..."
-      }
-    ],
-    [
-      ".venv/Lib/site-packages/pyparsing/ai/best_practices.md",
-      {
-        "path": "/.venv/Lib/site-packages/pyparsing/ai",
-        "tags": [],
-        "preview": "<!-- This file contains instructions for best practices for developing parsers with pyparsing, and c..."
-      }
-    ],
-    [
-      ".venv/Lib/site-packages/pip/_vendor/idna/LICENSE.md",
-      {
-        "path": "/.venv/Lib/site-packages/pip/_vendor/idna",
-        "tags": [],
-        "preview": "BSD 3-Clause License Copyright (c) 2013-2026, Kim Davies and contributors. All rights reserved. Redi..."
+        "preview": "Written in 2015 by Sebastiano Vigna (vigna@acm.org) To the extent possible under law, the author has..."
       }
     ],
     [
@@ -265,6 +205,14 @@
       }
     ],
     [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64",
+        "tags": [],
+        "preview": "Adapted from a C++ implementation of Chris Doty-Humphrey's SFC PRNG. https://gist.github.com/imneme/..."
+      }
+    ],
+    [
       ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
       {
         "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox",
@@ -273,19 +221,11 @@
       }
     ],
     [
-      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+      "README.md",
       {
-        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64",
+        "path": "/",
         "tags": [],
-        "preview": "Written in 2015 by Sebastiano Vigna (vigna@acm.org) To the extent possible under law, the author has..."
-      }
-    ],
-    [
-      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
-      {
-        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64",
-        "tags": [],
-        "preview": "Adapted from a C++ implementation of Chris Doty-Humphrey's SFC PRNG. https://gist.github.com/imneme/..."
+        "preview": "A from-scratch study of credit-default prediction on the UCI \"Default of Credit Card Clients\" data (..."
       }
     ],
     [
@@ -305,11 +245,11 @@
       }
     ],
     [
-      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "math/01_bernoulli_mle.md",
       {
-        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions",
+        "path": "/math",
         "tags": [],
-        "preview": "Copyright (c) 2005-2017, NumPy Developers. All rights reserved. Redistribution and use in source and..."
+        "preview": "Bernoulli ($yi\\in\\{0,1\\}$, $k=\\sumi yi$, $N$ customers) pmf: $P(Y=y)=p^{y}(1-p)^{1-y}$ loglik: $\\ell..."
       }
     ],
     [
@@ -321,6 +261,38 @@
       }
     ],
     [
+      "math/02_logistic other maths.md",
+      {
+        "path": "/math",
+        "tags": [],
+        "preview": "For one customer $i$, the log-likelihood is: $$ \\elli = yi \\ln(pi) + (1 - yi)\\ln(1 - pi) $$ Because ..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/pip-26.2.1.dist-info/licenses/src/pip/_vendor/idna",
+        "tags": [],
+        "preview": "BSD 3-Clause License Copyright (c) 2013-2026, Kim Davies and contributors. All rights reserved. Redi..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/zmq/backend/cffi/README.md",
+      {
+        "path": "/.venv/Lib/site-packages/zmq/backend/cffi",
+        "tags": [],
+        "preview": "PyZMQ's CFFI support is designed only for (Unix) systems conforming to havesysunh = True."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/pyzmq-27.3.0.dist-info/licenses/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/pyzmq-27.3.0.dist-info/licenses",
+        "tags": [],
+        "preview": "BSD 3-Clause License Copyright (c) 2009-2012, Brian Granger, Min Ragan-Kelley All rights reserved. R..."
+      }
+    ],
+    [
       ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
       {
         "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft",
@@ -329,11 +301,51 @@
       }
     ],
     [
+      ".venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions",
+        "tags": [],
+        "preview": "Copyright (c) 2005-2017, NumPy Developers. All rights reserved. Redistribution and use in source and..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
+      {
+        "path": "/.venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/licenses",
+        "tags": [],
+        "preview": "This is a (possibly incomplete) list of all the contributors to python-dateutil, initially generated..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/pip/_vendor/idna/LICENSE.md",
+      {
+        "path": "/.venv/Lib/site-packages/pip/_vendor/idna",
+        "tags": [],
+        "preview": "BSD 3-Clause License Copyright (c) 2013-2026, Kim Davies and contributors. All rights reserved. Redi..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/debugpy/_vendored/pydevd/pydevd_plugins/extensions/README.md",
+      {
+        "path": "/.venv/Lib/site-packages/debugpy/_vendored/pydevd/pydevd_plugins/extensions",
+        "tags": [],
+        "preview": "Extensions allow extending the debugger without modifying the debugger code. This is implemented wit..."
+      }
+    ],
+    [
       ".venv/Lib/site-packages/numpy/random/LICENSE.md",
       {
         "path": "/.venv/Lib/site-packages/numpy/random",
         "tags": [],
         "preview": "This software is dual-licensed under the The University of Illinois/NCSA Open Source License (NCSA) ..."
+      }
+    ],
+    [
+      ".venv/Lib/site-packages/pyparsing/ai/best_practices.md",
+      {
+        "path": "/.venv/Lib/site-packages/pyparsing/ai",
+        "tags": [],
+        "preview": "<!-- This file contains instructions for best practices for developing parsers with pyparsing, and c..."
       }
     ]
   ],
