@@ -25,11 +25,11 @@ This project was built for the *Probability for AI* course and inspired by self-
 
 | Model | Log loss | Accuracy | Mean epistemic variance |
 |---|---|---|---|
-| Bernoulli baseline ($p = 0.221$) | 0.529 | 77.9% | — |
-| Logistic regression | 0.465 | 81.0% | — |
-| Single neural network | 0.431 | 82.0% | — |
-| **Deep Ensemble** ($M=5$, same data) | **0.4295** | — | 0.0010 |
-| Naive Bootstrap ($M=5$, resampled rows) | 0.4319 | — | 0.0026 |
+| Bernoulli baseline ($p = 0.221$) | 0.529 | 77.87% | — |
+| Logistic regression | 0.465 | 80.95% | — |
+| Single neural network | 0.431 | 81.99% | — |
+| **Deep Ensemble** ($M=5$, same data) | **0.4295** | 82.05% | 0.0010 |
+| Naive Bootstrap ($M=5$, resampled rows) | 0.4319 | 82.05% | 0.0026 |
 
 ### Key findings
 * **Logistic vs. baseline:** Training and test log loss match (`0.465`), with no sign of overfitting. Strongest feature: latest repayment status (`PAY_0`, default odds $\times 1.93$ per standard deviation).
